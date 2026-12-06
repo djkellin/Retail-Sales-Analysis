@@ -37,7 +37,11 @@ Retail transaction dataset containing customer information, product categories, 
 
 ## Key Findings
 
-*Coming soon.*
+### Finding 1: Revenue by Product Category
+
+Electronics generated the highest revenue at $156,905, followed closely by Clothing at $155,580. Beauty generated $143,515 in revenue. Across all three categories, total revenue was $456,000.
+
+Electronics contributed approximately 34.4% of total revenue. However, the relatively small difference between Electronics and Clothing suggests that sales performance is fairly balanced across the three product categories.
 
 ## Visualizations
 
